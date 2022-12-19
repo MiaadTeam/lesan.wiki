@@ -31,3 +31,9 @@ GraphQL is a descriptive language with a general approach and is not optimized f
 Sending requests in GraphQL is not in the common and popular formats like JSON. And this factor makes sending requests complicated with many current tools.
 
 The common standards of requests on the web platform have not been used and [new concepts](https://graphql.org/learn/queries/) such as query, mutation, etc have been created (this has advantages and disadvantages).
+
+## Lesan's solution for how to communicate between the server and the client
+The idea of ​​connecting client-side nodes with the backend in Lasan is inspired by GraphQL. But we tried to make this communication simpler and more practical. So that we can solve the problems mentioned above.
+To do this, we paid attention to the following two points:
+1. Do not add any language to the client and server side. (such as the GQL language in GraphQL ).
+1. Instead of implementing complex logic to filter the fields selected by the user, let's use the logic implemented inside the databases (here we mean MongoDB). Because the algorithms implemented in the databases are more comprehensive and optimal due to direct connection with the data.
